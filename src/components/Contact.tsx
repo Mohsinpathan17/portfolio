@@ -29,20 +29,14 @@ export default function Contact() {
   return (
     <>
       <section id="contact" className="contact-section container">
-        <SectionLabel number="05">LET’S BUILD SOMETHING</SectionLabel>
+        <SectionLabel number="03">CONTACT</SectionLabel>
         <div className="contact-grid">
           <div>
             <h2>
-              A good conversation
-              <br />
-              can start something
-              <br />
-              <span>great.</span>
+              Let’s talk<br/><span>about work.</span>
             </h2>
             <p>
-              Have a role, a project or an interesting problem?
-              <br />
-              I’d like to hear about it.
+              I’m available for engineering roles and web projects. Send me the details or a link to the role.
             </p>
             <a
               className="contact-email"
@@ -57,7 +51,7 @@ export default function Contact() {
               <i />
               Open to opportunities
             </span>
-            <h3>Start with a hello.</h3>
+            <h3>Mohsin Pathan</h3>
             <a className="email-address" href={`mailto:${profile.email}`}>
               {profile.email}
             </a>
