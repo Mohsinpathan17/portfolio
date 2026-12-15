@@ -54,20 +54,17 @@ export default function Home() {
         <div className="hero-copy">
           <div className="hero-eyebrow">
             <Asterisk className="small-cross" size={29} strokeWidth={1.7} />
-            MOHSIN PATHAN / CREATIVE ENGINEER
+            COMPUTER ENGINEER / PUNE, INDIA
           </div>
           <h1>
-            Useful software.
+            Mohsin Pathan<span>.</span>
             <br />
-            <span>
-              Thoughtfully
-              <br className="hero-break" /> built.
-            </span>
+            <span style={{fontSize: "0.71em", letterSpacing: "-0.045em"}}>AI &amp; web developer</span>
           </h1>
           <p>
-            I’m <strong>Mohsin Pathan</strong>, a computer engineer in Pune. I
-            turn ideas into web products and applied ML systems, with care for
-            how they work and how they feel.
+            I build tools that turn a short request into something you can use.
+            <strong> NEXYRAL</strong> creates editable web apps.
+            <strong> Talent Scout</strong> turns job ads into hiring reports.
           </p>
           <div className="hero-actions">
             <a className="button dark" href="#work">
@@ -75,7 +72,7 @@ export default function Home() {
               <ArrowDownRight size={19} />
             </a>
             <a className="button quiet" href={profile.resume} download>
-              View résumé
+              Download résumé
               <Download size={17} />
             </a>
           </div>
@@ -92,25 +89,25 @@ export default function Home() {
             onClick={() => setSnapshot(true)}
           >
             <FileText size={15} />
-            Just a minute? Read my quick profile
+            Quick profile · skills, experience & contact
             <ArrowUpRight size={15} />
           </button>
         </div>
         <Assembly />
       </section>
       <div className="focus-strip container">
-        <span>THREE WAYS I THINK</span>
+        <span>ENGINEERING FOCUS</span>
         <div>
           <Braces size={18} />
-          Interfaces that feel considered
+          React & TypeScript
         </div>
         <div>
           <BrainCircuit size={18} />
-          Intelligence with a purpose
+          Python & applied ML
         </div>
         <div>
           <Layers3 size={18} />
-          Systems that hold together
+          Flask & LangGraph
         </div>
       </div>
       <ProjectDeck />
@@ -119,9 +116,9 @@ export default function Home() {
           <div>
             <SectionLabel number="01">SELECTED WORK</SectionLabel>
             <h2>
-              Don’t just read about it.
+              Selected projects.
               <br />
-              <span>Try the work.</span>
+              <span>Demos and source code.</span>
             </h2>
           </div>
           <ExternalLink href={profile.github}>More on GitHub</ExternalLink>
