@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowDownRight, ArrowUpRight, Download, Sprout } from "lucide-react";
-import Knot from "../components/Knot";
+import DeviceShowcase from "../components/Knot";
 import ProfileDialog from "../components/ProfileDialog";
 import { ExternalLink } from "../components/ui";
 import { experience, nexyral, profile } from "../lib/content";
@@ -27,7 +27,7 @@ export default function Home() {
         </div>
         <button className="quick" ref={trigger} onClick={()=>setSnapshot(true)}>Quick profile <ArrowUpRight size={16}/></button>
       </div>
-      <Knot/>
+      <DeviceShowcase/>
     </section>
     <div className="ribbon">
       <a href={"mailto:"+profile.email}>Email me <ArrowUpRight size={17}/></a>
@@ -59,8 +59,8 @@ export default function Home() {
           <a className="visual v3" href="/krishisetu.html" target="_blank" rel="noopener noreferrer" aria-label="Open KrishiSetu"><Sprout strokeWidth={1.1}/></a>
           <span className="serial">03 / Python · Scikit-learn · Flask</span>
           <h3>KrishiSetu</h3>
-          <p>I built a Maharashtra weather dashboard where you can compare forecasts with 4,492 historical pest observations by week and humidity.</p>
-          <div className="more"><ExternalLink href="/krishisetu.html">Live app</ExternalLink><ExternalLink href={crop}>Source</ExternalLink><a href="#research">Research <ArrowDownRight size={17}/></a></div>
+          <p>Explore a 3D farm, seven-day forecasts for 17 locations in Maharashtra and 4,492 historical pest observations.</p>
+          <div className="more"><a className="launch" href="/krishisetu.html" target="_blank" rel="noopener noreferrer">Open live app <ArrowUpRight size={16}/></a><ExternalLink href={crop}>Source</ExternalLink><a href="#research">Research <ArrowDownRight size={17}/></a></div>
         </article>
         <article className="tile">
           <a className="visual v4" href="https://websiteswithpunch.com" target="_blank" rel="noopener noreferrer"><b>WEBSITES<br/>WITH PUNCH.</b></a>
@@ -88,7 +88,7 @@ export default function Home() {
       </article>)}
       <div className="notes">
         <article className="paper"><span className="serial">Education / 2026</span><h3>B.E. in Computer Science</h3><p>Government College of Engineering &amp; Research, Avasari Khurd<br/>Savitribai Phule Pune University<br/>CGPA 7.44 / 10</p></article>
-        <article className="paper" id="research"><span className="serial">Research / ICRTSET-2026</span><h3>Pest Outbreak Prediction for Kharif Crops Using Machine Learning</h3><ExternalLink href={crop}>Explore the project</ExternalLink></article>
+        <article className="paper" id="research"><span className="serial">Research / ICRTSET-2026</span><h3>Pest Outbreak Prediction for Kharif Crops Using Machine Learning</h3><ExternalLink href="/krishisetu.html">Open KrishiSetu</ExternalLink></article>
       </div>
     </section>
     {snapshot && <ProfileDialog onClose={()=>{setSnapshot(false);requestAnimationFrame(()=>trigger.current?.focus())}}/>}
