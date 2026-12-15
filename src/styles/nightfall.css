@@ -215,3 +215,30 @@ body { background:radial-gradient(ellipse at 50% 18%,#1b285098,transparent 47%),
  .dimension-ring,.dimension-planet,.experience-list>article {transition:none;}
  .experience-list>article:hover {transform:none;}
 }
+
+/* Keep the projected artwork inside the viewport without changing sticky navigation. */
+main { overflow-x: clip; }
+.dimension-grid > *, .hero-copy, .secondary-projects > article > * { min-width: 0; }
+.dimension-details p { font-size: 15px; line-height: 1.6; }
+.dimension-meta { line-height: 1.65; }
+.hero .snapshot-link { color: #bbcee9; text-align: left; }
+.hero .assembly-description { font-size: 13px; line-height: 1.55; }
+.profile-dialog .dialog-links { gap: 14px 22px; }
+.profile-dialog dd { overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+  .dimension-section { padding-block: 64px; }
+  .dimension-eyebrow { margin-bottom: 28px; }
+  .dimension-copy h2 { font-size: clamp(35px, 9.6vw, 55px); letter-spacing: -.055em; }
+  .dimension-switches button { padding: 16px 6px; gap: 10px; font-size: 11px; }
+  .dimension-details { padding: 22px 18px; }
+  .dimension-details h3 { font-size: 25px; }
+  .hero .hero-actions { flex-wrap: wrap; }
+  .hero .snapshot-link { white-space: normal; }
+  .hero .hero-eyebrow { font-size: 9px; letter-spacing: 1px; }
+  .hero .assembly-description { min-height: 3.2em; }
+  .profile-dialog { padding: 36px 22px 24px; }
+  .profile-dialog dl > div { display: grid; grid-template-columns: 1fr; gap: 5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .assembly-canvas svg g { transition: none !important; }
+}
