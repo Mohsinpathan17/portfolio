@@ -286,6 +286,44 @@ export default function Home() {
               </div>
             </div>
           </article>
+          <article
+            id="talent-market-scout"
+            className="project-card"
+            style={{ gridColumn: "1 / -1", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 390px), 1fr))", scrollMarginTop: 100 }}
+          >
+            <div className="project-card-copy">
+              <span className="eyebrow">04 / AI AGENT</span>
+              <h3>Talent Market Scout</h3>
+              <p>
+                Recruiters enter a role and location. The agent asks for missing
+                details, compares live Adzuna job ads and flags thin salary
+                data before exporting a hiring brief in Markdown or JSON.
+              </p>
+              <div className="project-tags">
+                <span>Python</span><span>LangGraph</span><span>LangChain</span><span>Flask</span>
+              </div>
+              <div className="project-inline-links" style={{ flexWrap: "wrap" }}>
+                <ExternalLink href="https://talent-market-scout-d2kd.onrender.com">Live demo</ExternalLink>
+                <ExternalLink href="https://github.com/Mohsinpathan17/talent-market-scout">Source code</ExternalLink>
+              </div>
+            </div>
+            <div style={{ display: "grid", alignContent: "center", gap: 18, padding: "clamp(24px, 4vw, 56px)", background: "radial-gradient(ellipse at top right, #17485d, #091529 80%)" }}>
+              <span className="eyebrow" style={{ color: "#91f5f2" }}>SAMPLE BRIEF / BANGALORE</span>
+              <strong style={{ fontSize: "clamp(24px, 3vw, 36px)", color: "#f4f9ff" }}>Data Analyst</strong>
+              <div aria-hidden="true" style={{ display: "grid", gridTemplateColumns: "repeat(49, 1fr)", gap: 3 }}>
+                {Array.from({ length: 49 }, (_, index) => (
+                  <span key={index} style={{ height: 46, borderRadius: 4, background: index < 4 ? "#83fff5" : "#36536e" }} />
+                ))}
+              </div>
+              <div style={{ color: "#c5d6e9", lineHeight: 1.65 }}>
+                <strong style={{ color: "#83fff5" }}>4 of 49</strong> postings disclosed pay.
+                The brief marks the salary estimate as low confidence.
+              </div>
+              <div>
+                <ExternalLink href="https://github.com/Mohsinpathan17/talent-market-scout/blob/main/samples/data-analyst-bangalore/brief.md">Read sample brief</ExternalLink>
+              </div>
+            </div>
+          </article>
         </div>
         <div className="smaller-project">
           <span className="eyebrow">ALSO BUILT</span>
