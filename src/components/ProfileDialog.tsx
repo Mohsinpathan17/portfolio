@@ -36,11 +36,10 @@ export default function ProfileDialog({ onClose }: { onClose: () => void }) {
       >
         <X size={20} />
       </button>
-      <span className="eyebrow">THE SHORT VERSION</span>
+      <span className="eyebrow">ENGINEERING PROFILE</span>
       <h2 id="profile-title">Mohsin Pathan.</h2>
       <p>
-        Computer engineer in Pune, working across web products and applied
-        machine learning.
+        Pune, India · Open to engineering roles in web development and applied AI.
       </p>
       <dl>
         <div>
@@ -52,8 +51,12 @@ export default function ProfileDialog({ onClose }: { onClose: () => void }) {
           <dd>React / TypeScript · Python / Flask · applied ML</dd>
         </div>
         <div>
-          <dt>Flagship work</dt>
-          <dd>NEXYRAL — a live AI frontend-building workspace</dd>
+          <dt>Web product</dt>
+          <dd>NEXYRAL · AI frontend builder with preview, recovery and export</dd>
+        </div>
+        <div>
+          <dt>AI agent</dt>
+          <dd>Talent Scout · LangGraph agent that asks clarifying questions and compares live job postings</dd>
         </div>
         <div>
           <dt>Research</dt>
@@ -64,8 +67,10 @@ export default function ProfileDialog({ onClose }: { onClose: () => void }) {
           <dd>Engineering roles, freelance work and collaboration</dd>
         </div>
       </dl>
-      <div className="dialog-links">
-        <ExternalLink href={nexyral.live}>Try NEXYRAL</ExternalLink>
+      <div className="dialog-links" style={{ flexWrap: "wrap" }}>
+        <ExternalLink href={nexyral.live}>NEXYRAL</ExternalLink>
+        <ExternalLink href="https://talent-market-scout-d2kd.onrender.com">Talent Scout</ExternalLink>
+        <ExternalLink href={profile.linkedin}>LinkedIn</ExternalLink>
         <ExternalLink href={profile.github}>GitHub</ExternalLink>
       </div>
       <a href={profile.resume} className="button dark" download>
