@@ -56,11 +56,11 @@ export default function Home() {
           <div className="more"><ExternalLink href="https://talent-market-scout-d2kd.onrender.com">Live demo</ExternalLink><ExternalLink href={scout}>Source</ExternalLink><ExternalLink href={scout+"/tree/main/samples"}>Sample reports</ExternalLink></div>
         </article>
         <article className="tile">
-          <a className="visual v3" href={crop} target="_blank" rel="noopener noreferrer" aria-label="KrishiSetu source"><Sprout strokeWidth={1.1}/></a>
+          <a className="visual v3" href="/krishisetu.html" target="_blank" rel="noopener noreferrer" aria-label="Open KrishiSetu"><Sprout strokeWidth={1.1}/></a>
           <span className="serial">03 / Python · Scikit-learn · Flask</span>
           <h3>KrishiSetu</h3>
-          <p>I compared machine learning models to explore how weather and soil conditions can help predict pest outbreaks in Maharashtra’s Kharif crops.</p>
-          <div className="more"><ExternalLink href={crop}>Source</ExternalLink><a href="#research">Research <ArrowDownRight size={17}/></a></div>
+          <p>I built a Maharashtra weather dashboard where you can compare forecasts with 4,492 historical pest observations by week and humidity.</p>
+          <div className="more"><ExternalLink href="/krishisetu.html">Live app</ExternalLink><ExternalLink href={crop}>Source</ExternalLink><a href="#research">Research <ArrowDownRight size={17}/></a></div>
         </article>
         <article className="tile">
           <a className="visual v4" href="https://websiteswithpunch.com" target="_blank" rel="noopener noreferrer"><b>WEBSITES<br/>WITH PUNCH.</b></a>
