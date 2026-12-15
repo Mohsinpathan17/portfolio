@@ -4,7 +4,8 @@ import { ArrowUpRight, MousePointer2 } from "lucide-react";
 const projects = [
   { name: "NEXYRAL", code: "N", kind: "AI PRODUCT", stack: "React / TypeScript / AI", title: "Build what you imagine.", description: "An AI-assisted app builder with previews, revisions, version recovery and source export.", url: "https://nexyral.online", action: "Launch NEXYRAL" },
   { name: "KRISHISETU", code: "K", kind: "APPLIED MACHINE LEARNING", stack: "Python / XGBoost / Flask", title: "Predict what matters.", description: "Researching crop pest prediction using environmental features and machine-learning models.", url: "https://github.com/Mohsinpathan17/Krishisetu", action: "Explore KrishiSetu" },
-  { name: "WEBSITES WITH PUNCH", code: "P", kind: "WEB EXPERIENCE", stack: "React / Vite / Tailwind", title: "Make an impression.", description: "A contemporary web studio site presenting business websites, maintenance and customer contact options.", url: "https://websiteswithpunch.com", action: "Explore the website" }
+  { name: "WEBSITES WITH PUNCH", code: "P", kind: "WEB EXPERIENCE", stack: "React / Vite / Tailwind", title: "Make an impression.", description: "A contemporary web studio site presenting business websites, maintenance and customer contact options.", url: "https://websiteswithpunch.com", action: "Explore the website" },
+  { name: "TALENT MARKET SCOUT", code: "T", kind: "AI AGENT", stack: "Python / LangGraph / Flask", title: "Read the hiring market.", description: "Turn a hiring request into a brief on demand, advertised pay and skills, drawn from live Adzuna job postings.", url: "https://talent-market-scout-d2kd.onrender.com", action: "Launch Talent Scout" }
 ];
 
 export default function ProjectDeck() {
