@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowDownRight, ArrowUpRight, Download, Sprout } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, Download, Gift, Settings, Sprout } from "lucide-react";
 import DeviceShowcase from "../components/Knot";
 import ProfileDialog from "../components/ProfileDialog";
 import { ExternalLink } from "../components/ui";
@@ -9,6 +9,18 @@ import "../styles/studio.css";
 
 const scout = "https://github.com/Mohsinpathan17/talent-market-scout";
 const crop = "https://github.com/Mohsinpathan17/Krishisetu";
+const contributions = [
+  {
+    name: "Craftora", url: "https://gowithcraftora.com/", slug: "craftora",
+    category: "05 / E-commerce", icon: Gift, color: "#802744", background: "radial-gradient(circle at 75% 20%, #fff1ce, transparent 55%), #f6c3cf",
+    detail: "A handmade gifting store where shoppers can compare product variations, personalise gifts and send their cart to the seller on WhatsApp.",
+  },
+  {
+    name: "Indian Vibratory System", url: "https://indianvibratorysystem.com/", slug: "indian-vibratory-system",
+    category: "06 / Industrial B2B", icon: Settings, color: "#a9defa", background: "radial-gradient(circle at 75% 20%, #285575, transparent 60%), #102439",
+    detail: "A product catalogue that helps industrial buyers compare feeder specifications and share component photos with the manufacturer.",
+  },
+];
 const roles = [...experience.slice(1), ...experience.slice(0,1)];
 
 export default function Home() {
@@ -69,6 +81,17 @@ export default function Home() {
           <p>A web studio site where business owners can compare pricing, review maintenance options and contact the team about a project.</p>
           <div className="more"><ExternalLink href="https://websiteswithpunch.com">Live website</ExternalLink><ExternalLink href="https://github.com/Mohsinpathan17/websites-with-punch">Source</ExternalLink></div>
         </article>
+        {contributions.map(({ name, url, slug, category, icon: Icon, color, background, detail }) => (
+          <article key={slug} id={slug} className="tile">
+            <a className="visual" href={url} target="_blank" rel="noopener noreferrer" aria-label={`Visit ${name}`} style={{ color, background }}>
+              <Icon size="42%" strokeWidth={1.1} aria-hidden="true" />
+            </a>
+            <span className="serial">{category} · Contributor at Makvion Technologies</span>
+            <h3>{name}</h3>
+            <p>{detail}</p>
+            <div className="more"><ExternalLink href={url}>Live website</ExternalLink><ExternalLink href={`https://makvion.com/work/${slug}`}>Makvion case study</ExternalLink></div>
+          </article>
+        ))}
       </div>
       <div className="extra"><span>Also built with Flask</span><ExternalLink href="https://github.com/Mohsinpathan17/flask-student-management">Student management system</ExternalLink></div>
     </section>
@@ -83,6 +106,11 @@ export default function Home() {
     </section>
     <section id="experience">
       <div className="s-head"><h2>Experience<span>.</span></h2><span className="serial">02 / Work history</span></div>
+      <article className="job">
+        <span>June 2026 – Present</span>
+        <div><h3>Full Stack Developer Intern</h3><ExternalLink href="https://makvion.com/">Makvion Technologies</ExternalLink></div>
+        <p>I work with the team on client websites. I contributed to the <a href="#craftora"><u>Craftora</u></a> online store and the <a href="#indian-vibratory-system"><u>Indian Vibratory System</u></a> industrial catalogue.</p>
+      </article>
       {roles.map(job=><article key={job.role} className="job">
         <span>{job.date}</span><div><h3>{job.role}</h3>{job.company}</div><p>{job.description}</p>
       </article>)}
